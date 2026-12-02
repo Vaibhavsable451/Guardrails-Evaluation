@@ -8,7 +8,7 @@ API key or network access is needed to run triage.
 
 ## Quickstart
 
-Requires Python 3.11 or newer. From the project root:
+Requires Python 3.11 or later in the Python 3 series. From the project root:
 
 ```powershell
 python -m pip install -e ".[app]"
