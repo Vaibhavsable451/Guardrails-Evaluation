@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orca-triage"
+version = "0.1.0"
+description = "Offline LLM triage assistant with guardrails and evaluation"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+app = [
+    "langchain>=1.0",
+    "langgraph>=1.0",
+    "streamlit>=1.40",
+]
+
+[project.scripts]
+orca-triage = "orca_triage.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["orca_triage*"]
